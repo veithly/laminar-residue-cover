@@ -1,0 +1,20 @@
+{
+  "name": "laminar-residue-cover",
+  "version": "0.1.0",
+  "description": "Exact coverage and phase witnesses for divisibility chains of residue classes",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "test/residue-cover.test.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
